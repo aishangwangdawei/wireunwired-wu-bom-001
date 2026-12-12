@@ -1,0 +1,6 @@
+MPN,Manufacturer,Quantity,Reference Designators,Description
+STM32G031K8T6,STMicroelectronics,1,U1,MCU
+,Texas Instruments,1,U2,Regulator
+GRM188R71C104KA01D,Murata,2,C1 C2,Capacitor
+GRM188R71C104KA01D,Murata,3,C2 C3,Capacitor
+USBLC6-2SC6,STMicroelectronics,0,D1,ESD
